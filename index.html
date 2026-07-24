@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium image slider with autoplay, fullscreen, dark mode, and touch support"
+    />
+    <title>Premium Image Slider</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero-header">
+        <div class="brand-block">
+          <p class="eyebrow">Premium showcase</p>
+          <h1>Immersive visual stories</h1>
+          <p class="lead">
+            A refined, modern carousel crafted for premium storytelling and
+            fluid browsing.
+          </p>
+        </div>
+
+        <div class="header-actions" aria-label="Slider actions">
+          <button
+            id="playPauseBtn"
+            class="icon-btn"
+            aria-label="Pause autoplay"
+          >
+            ⏸
+          </button>
+          <button
+            id="fullscreenBtn"
+            class="icon-btn"
+            aria-label="Toggle fullscreen"
+          >
+            ⛶
+          </button>
+          <button
+            id="themeToggle"
+            class="icon-btn"
+            aria-label="Toggle dark mode"
+          >
+            🌙
+          </button>
+        </div>
+      </header>
+
+      <section
+        class="slider-card"
+        id="sliderCard"
+        tabindex="0"
+        aria-label="Featured image carousel"
+      >
+        <div class="slider-toolbar">
+          <div class="slider-meta">
+            <span class="pill">Featured collection</span>
+            <span id="sliderCounter" class="counter" aria-live="polite"
+              >1 / 6</span
+            >
+          </div>
+
+          <div class="slider-controls">
+            <button id="prevBtn" class="nav-btn" aria-label="Previous slide">
+              ←
+            </button>
+            <button id="nextBtn" class="nav-btn" aria-label="Next slide">
+              →
+            </button>
+          </div>
+        </div>
+
+        <div class="slider-viewport">
+          <div id="sliderTrack" class="slider-track" aria-live="polite"></div>
+        </div>
+
+        <div class="slider-footer">
+          <div class="progress-bar" aria-hidden="true">
+            <span id="progressFill" class="progress-fill"></span>
+          </div>
+
+          <div
+            id="sliderDots"
+            class="dots"
+            role="tablist"
+            aria-label="Slide indicators"
+          ></div>
+        </div>
+
+        <div
+          id="sliderThumbnails"
+          class="thumbnails"
+          aria-label="Thumbnail navigation"
+        ></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
